@@ -6,7 +6,7 @@ A tiny playground repo for practicing GitHub pull requests.
 
 `src/add.js` exports a single `add(a, b)` function that returns the sum of
 two numbers. `tests/add.test.js` contains a few basic checks that you can
-recieve by running:
+run with:
 
 ```bash
 node tests/add.test.js
